@@ -1,0 +1,155 @@
+/* css file */
+
+/* Header section CSS start */
+
+header
+{
+	background:#ffafb8;
+}	
+header ul
+{
+	margin:0px;
+	padding:0px;
+}
+header li
+{
+	display: inline-block;
+	line-height: 50px;
+}
+header a
+{
+	color:white;
+	font-Size:22px;
+	text-decoration: none;
+	font-family: century gothic;
+	position:relative;
+	top:5px;
+	padding-right:5px;
+}
+.btnl
+{
+	background: black;
+	color: white;
+	height:28px;
+	position:relative;
+	top:5px;
+	
+}
+.input
+{
+	position:relative;
+	top:5px;
+	left:20px;
+	height:38px;
+	width:200px;
+	padding:5px;
+	border-radius:6px;
+	margin-left:10px;
+}
+.one
+{
+	position:relative;
+	top:8px;
+}
+/* banner section css start */
+.banner-section
+{
+	background: url('../images/1.jpg');
+	height:550px;
+	background-size: cover;
+
+}
+h1
+{
+	font-family:calibri;
+	text-align:center;
+}
+.about p
+{
+	font-Size:30px;
+	text-align: justify;
+	line-height: 50px;
+	font-family: Gabriola;
+	color:#94225d;
+
+}
+
+/*learning plateform css Start*/
+
+.learning div
+{
+	text-align: center;
+	width:28%;
+	display: inline-block;
+	margin: 5px;
+	padding: 8px;
+
+}
+.learning img
+{
+
+	height:52%;
+	width:100%;
+}
+.learning p
+{
+	font-family: calibri;
+	text-align: justify;
+	font-size:20px;
+}
+.learning img:hover
+{
+	opacity:0.4;
+	cursor:crosshair;
+	transform: scale(1.2,1.2);
+	transition:ease-in-out 2s;
+
+}
+/* Technology Section css Start*/
+.row div
+{
+	width:22%;
+	display: inline-block;
+	text-align: center;
+	padding:5px;
+}
+.row img
+{
+	width:70%;
+	height:32%;
+}
+/*service section css start */
+.service-section div
+{
+	width:18%;
+	display:inline-block;
+	margin: 5px;
+	padding:20px;
+	background: #ffafb8;
+}
+.service-section div:hover
+{
+	background: #fff;
+}
+.service-section div p
+{
+	font-family:Century Gothic;
+}
+.Social a
+{
+	font-Size:40px;
+	color:black;
+}
+/*Contact Section Css Start*/
+.contact-section
+{
+	width:100%;
+	display:flex;
+	padding-top:20px;
+}
+
+
+
+
+
+
